@@ -1,0 +1,212 @@
+.splitLayout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #FFFFFF;
+}
+
+.leftSide {
+  flex: 1;
+  padding: 8rem 4rem 4rem 10%;
+  display: flex;
+  flex-direction: column;
+}
+
+.rightSide {
+  flex: 1;
+  position: relative;
+  display: none;
+}
+
+@media (min-width: 992px) {
+  .rightSide {
+    display: block;
+  }
+}
+
+.image {
+  object-fit: cover;
+}
+
+.title {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 1.05rem;
+  margin-bottom: 2.5rem;
+  line-height: 1.5;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  max-width: 520px;
+}
+
+.row {
+  display: flex;
+  gap: 1rem;
+}
+
+.row .input {
+  flex: 1;
+}
+
+.input {
+  padding: 1.1rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #D0D0D0;
+  background-color: #FFFFFF;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--text-primary);
+  transition: border-color 0.2s;
+  width: 100%;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--text-primary);
+}
+
+.input::placeholder {
+  color: #999;
+}
+
+select.input {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%231A1A1A%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.7em top 50%;
+  background-size: 0.65em auto;
+  cursor: pointer;
+}
+
+.textarea {
+  padding: 1.1rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #D0D0D0;
+  background-color: #FFFFFF;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--text-primary);
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--text-primary);
+}
+
+.textarea::placeholder {
+  color: #999;
+}
+
+.submitBtn {
+  margin-top: 0.5rem;
+  padding: 1.2rem;
+  font-size: 1.1rem;
+  background-color: var(--accent-gold);
+  color: var(--text-primary);
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s, transform 0.1s;
+  font-family: inherit;
+}
+
+.submitBtn:hover {
+  background-color: var(--accent-gold-hover);
+}
+
+.submitBtn:active {
+  transform: scale(0.98);
+}
+
+.disclaimer {
+  font-size: 0.8rem;
+  color: #999;
+  line-height: 1.5;
+}
+
+.disclaimer a {
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+
+/* ── Success State ── */
+.successMessage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex: 1;
+  padding: 2rem;
+}
+
+.successIcon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #2ecc71;
+  color: white;
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.successTitle {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.successText {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 400px;
+  margin-bottom: 2rem;
+}
+
+.successBtn {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background-color: var(--accent-gold);
+  color: var(--text-primary);
+  font-weight: 700;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.successBtn:hover {
+  background-color: var(--accent-gold-hover);
+}
+
+@media (max-width: 600px) {
+  .leftSide {
+    padding: 7rem 1.5rem 3rem;
+  }
+  .title {
+    font-size: 2.5rem;
+  }
+  .row {
+    flex-direction: column;
+  }
+}

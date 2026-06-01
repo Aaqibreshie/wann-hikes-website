@@ -1,0 +1,192 @@
+.main {
+  background-color: var(--bg-dark);
+  color: var(--text-inverse);
+  min-height: 100vh;
+}
+
+/* ── Hero ── */
+.hero {
+  position: relative;
+  height: 70vh;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.heroBg {
+  object-fit: cover;
+  object-position: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(21, 24, 28, 1) 100%);
+  z-index: 1;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 0 2rem;
+  transform: translateY(20px);
+}
+
+.heroTitle {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 4.5rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.heroSubtitle {
+  font-size: 1.25rem;
+  color: #E0E0E0;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+/* ── Story Section ── */
+.storySection {
+  padding: 8rem 0;
+}
+
+.storyContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.sectionTitle {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 2rem;
+  letter-spacing: -0.01em;
+}
+
+.storyText p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #C0C0C0;
+  margin-bottom: 1.5rem;
+}
+
+.storyImageWrapper {
+  position: relative;
+  height: 600px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.storyImage {
+  object-fit: cover;
+}
+
+/* ── Values Section ── */
+.valuesSection {
+  padding: 6rem 0 8rem;
+  background-color: rgba(255,255,255,0.02);
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+}
+
+.valueCard {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 3rem 2.5rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.valueCard:hover {
+  transform: translateY(-5px);
+  border-color: rgba(232, 168, 56, 0.3); /* gold hint */
+}
+
+.valueIconWrapper {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 1.5rem;
+  background: rgba(232, 168, 56, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.valueIcon {
+  color: var(--accent-gold);
+}
+
+.valueCard h3 {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #FFFFFF;
+}
+
+.valueCard p {
+  color: #A0A0A0;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+/* ── CTA ── */
+.ctaSection {
+  position: relative;
+  padding: 8rem 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(232, 168, 56, 0.05) 0%, rgba(0,0,0,0) 100%);
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.ctaOverlay h2 {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 3rem;
+  color: #FFFFFF;
+  margin-bottom: 1rem;
+}
+
+.ctaOverlay p {
+  font-size: 1.25rem;
+  color: #C0C0C0;
+  margin-bottom: 2.5rem;
+}
+
+/* ── Responsive ── */
+@media (max-width: 992px) {
+  .storyContainer {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .storyImageWrapper {
+    height: 400px;
+  }
+  .valuesGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 3.5rem;
+  }
+  .sectionTitle, .ctaOverlay h2 {
+    font-size: 2.5rem;
+  }
+}
